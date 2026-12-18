@@ -1,0 +1,43 @@
+id,identity,execution,output,performance
+b01_0.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b01_0.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b01_1.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b01_1.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b01_ref_-,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: unconstrained mmap
+b02_0.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b02_0.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b02_1.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b02_1.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b02_ref_-,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: unconstrained mmap
+b03_0.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b03_0.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b03_1.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b03_1.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b03_ref_-,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: unconstrained mmap
+b04_0.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b04_0.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b04_1.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b04_1.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b04_ref_-,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: unconstrained mmap
+b05_0.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b05_0.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b05_1.5_0,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b05_1.5_1,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,PASS
+b05_ref_-,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: unconstrained mmap
+p0.5,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+p1,PASS,REJECT: process failed,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+p1.5,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+p4,PASS,UNSUPPORTED: resident,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+pilot0,PASS,REJECT: process failed,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+pilot1,PASS,REJECT: process failed,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+q8a,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+smoke,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+t05,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+t15,PASS,PASS,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+text0.5_0,PASS,PASS,PASS,UNSUPPORTED: outside plan
+text0.5_1,PASS,PASS,PASS,UNSUPPORTED: outside plan
+text1.5_0,PASS,PASS,PASS,UNSUPPORTED: outside plan
+text1.5_1,PASS,PASS,PASS,UNSUPPORTED: outside plan
+textref,PASS,PASS,UNSUPPORTED: reference,UNSUPPORTED: outside plan
+trace0,INDETERMINATE: tracer parent,UNSUPPORTED: separate syscall audit,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan
+trace1,INDETERMINATE: tracer parent,UNSUPPORTED: separate syscall audit,UNSUPPORTED: benchmark emits no predictions,UNSUPPORTED: outside plan

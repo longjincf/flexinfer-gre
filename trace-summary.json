@@ -1,0 +1,42 @@
+{
+  "trace0": {
+    "direct_opens": 1,
+    "records": 637,
+    "unique_offsets": 255,
+    "read_bytes": 5858324480,
+    "main_B": 4550684672,
+    "other_B": [
+      266969088,
+      260481024,
+      252223488,
+      181370880,
+      173408256,
+      173187072
+    ],
+    "offset_multiplicity": {
+      "2": 1,
+      "1": 135,
+      "28": 1,
+      "4": 118
+    },
+    "invalid": 0
+  },
+  "trace1": {
+    "direct_opens": 1,
+    "records": 639,
+    "unique_offsets": 255,
+    "read_bytes": 5866213376,
+    "main_B": 1160376320,
+    "other_B": [
+      4705837056
+    ],
+    "offset_multiplicity": {
+      "2": 1,
+      "1": 135,
+      "28": 1,
+      "5": 2,
+      "4": 116
+    },
+    "invalid": 0
+  }
+}

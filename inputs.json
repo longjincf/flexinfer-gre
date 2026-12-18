@@ -1,0 +1,9 @@
+{
+  "architecture": "llama",
+  "source": "unsloth/Llama-3.2-3B-Instruct-GGUF",
+  "quantization": "Q4_K_M",
+  "original_sha256": "6c99cc00ae910f6a532a80022cb4bc1939094527a089c29294b841c0bd87f74d",
+  "aligned_sha256": "7dc5cca6bc6d527469c34aae1c955940bcb1f29cfc792e67188c41d88a5527ef",
+  "diagnostic_Q8_0_original_sha256": "f34112a11b7dad74ab517dedf6dcf00d624c9adac2dc0c72c719ca0478554ef2",
+  "diagnostic_Q8_0_aligned_sha256": "63bd8c93ca964b25aafcde720420c7f2b68f801da4fec0bd80c2d69b4a1e523a"
+}

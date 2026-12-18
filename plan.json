@@ -1,0 +1,321 @@
+{
+  "frozen": "2026-12-18T15:57:31.540384+08:00",
+  "seed": 9070,
+  "order": [
+    [
+      "b01_ref_-",
+      "ref",
+      "-",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b01_0.5_1",
+      "0.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b01_0.5_0",
+      "0.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b01_1.5_0",
+      "1.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b01_1.5_1",
+      "1.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b02_1.5_1",
+      "1.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b02_1.5_0",
+      "1.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b02_ref_-",
+      "ref",
+      "-",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b02_0.5_0",
+      "0.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b02_0.5_1",
+      "0.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b03_ref_-",
+      "ref",
+      "-",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b03_0.5_1",
+      "0.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b03_0.5_0",
+      "0.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b03_1.5_1",
+      "1.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b03_1.5_0",
+      "1.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b04_1.5_0",
+      "1.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b04_1.5_1",
+      "1.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b04_ref_-",
+      "ref",
+      "-",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b04_0.5_1",
+      "0.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b04_0.5_0",
+      "0.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b05_1.5_1",
+      "1.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b05_1.5_0",
+      "1.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b05_ref_-",
+      "ref",
+      "-",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b05_0.5_0",
+      "0.5",
+      "0",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ],
+    [
+      "b05_0.5_1",
+      "0.5",
+      "1",
+      4,
+      1,
+      "bench",
+      "src",
+      "model.gguf"
+    ]
+  ],
+  "model": "7dc5cca6bc6d527469c34aae1c955940bcb1f29cfc792e67188c41d88a5527ef",
+  "filename": "model.gguf",
+  "commit": "20084147b094aaf4f948303162934c862fcfc605",
+  "runner": "4c194f4f81c406c657eb80938e4dedb0c2e8e820da5eca839eb3ca576b6650de",
+  "script": "9cf2e6d572a520ecde042e81cf6f3914a20ab40ea7a27f5f7d03a262308441cf",
+  "flags": "1cfad8bf97e854d3b1694c0aae7ab0675dec8f4af0bf519de9f35b17a797aa76",
+  "device": "dfaf00fc5cd0902db3d3610c64cc0a234b2c03bcd58d2469672fb2d5decd30f6",
+  "patch": null,
+  "threads": 4,
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "batch": 64,
+  "ubatch": 64,
+  "ngl": 0,
+  "context": 4,
+  "runtime_ctx_batch_ubatch": [
+    32,
+    32,
+    32
+  ],
+  "expected_GiB": {
+    "0.5": 0.772,
+    "1.5": 1.216
+  },
+  "pilot_read_projection_GB": [
+    9.4,
+    12.5
+  ],
+  "approx_total_GB": 220,
+  "approx_wall_min": 12,
+  "alpha": "descriptive only, direction by median vs 1 and report all pairs",
+  "artifacts": {
+    "build.sh": "02d9f4420d1c1ce45cfb82c9a9f1ed27beaa60debd0d2a3d74865a7b6ef08515",
+    "align.py": "a31d802f733e0a84f68fa98a0340f0a3c908111d66b06c7ab48cc832c257107c",
+    "input.txt": "2265a2401a2935156c027069230344d967d1f9dddc7d342e94ddfa563b90f73b",
+    "offsets.txt": "5548a8de293ea00c5a0444659fa1bd28be9b9ab41ea815dda483bfd68d23b360",
+    "tokens.json": "208a0ecd04e566b5789596ffc091cff15cd45cd8b3b0475345af5659a0cb34d9",
+    "verify.py": "8d344b8b37ba684da468edbbc244bd598596f034fc133b8e828c467f57d120fc"
+  },
+  "binaries": {
+    "llama-bench": "46449f0e785cdce3504e06bdfb9792375981ee8d7aeef8957817d8e70b7d4458",
+    "flexinfer-bench": "caf8ecad7c6cb61bda73351a64ad2c89ff515cee06f1e926e7d9771d0f771de5",
+    "llama-batched-bench": "380d3ac792af17bcc85bc9d0fdc3b3eaf268a5f54d87852d8276bc09845d0119",
+    "libggml-prefetch.so": "0a018dcdb82efb5fef0b8f918087e90516cb32aff3af266aad0acf5e8d34238b",
+    "libggml.so": "02f2003a7f7d2b0c5831f0c9213453eac3cad247f40571121291f68c305a7062",
+    "libllava_shared.so": "a036d2c1a3cfcdf5ef00e4858e4eb9365dd3c9caee2db956abffa0b3fd141316",
+    "libllama.so": "b47fd3b3647d9f6949ebfc7fe4fd705da7a427ebc17bc98b550d11e0405bbf23",
+    "libllama-prefetch.so": "cd98d8fe48b8dadd109af1e4a3b14d1474f41088d15f05f2742fa168d0047ced"
+  },
+  "clock": "local ISO8601, elapsed monotonic",
+  "retry": "no automatic retry, new id required",
+  "prompt": "bench std::rand default, BOS if enabled",
+  "warmup": "pp full, tg one",
+  "cooldown_s": 3,
+  "timeout_s": 150,
+  "stop": "first nonzero, IO error, >85C before run or free disk <8 GiB",
+  "statistic": "median and linear Q1/Q3 of within-block tg1/tg0, all five complete comparable blocks required",
+  "cache": "no eviction; model SHA256 before each process",
+  "command_template": "run.py run(*order[i]), LD_LIBRARY_PATH=<build>/host/lib"
+}

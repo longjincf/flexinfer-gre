@@ -1,0 +1,15 @@
+raw/
+src/
+*.gguf
+*.bundle
+*.log
+*.help
+env.txt
+ldd.txt
+input.txt
+offsets.txt
+q8offsets.txt
+gate.txt
+verification.txt
+SHA256SUMS
+__pycache__/
